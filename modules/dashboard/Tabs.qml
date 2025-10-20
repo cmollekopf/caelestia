@@ -35,10 +35,6 @@ Item {
             text: qsTr("Dashboard")
         }
 
-        Tab {
-            iconName: "queue_music"
-            text: qsTr("Media")
-        }
 
         Tab {
             iconName: "speed"

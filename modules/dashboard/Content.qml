@@ -89,11 +89,6 @@ Item {
                     }
                 }
 
-                Pane {
-                    sourceComponent: Media {
-                        visibilities: root.visibilities
-                    }
-                }
 
                 Pane {
                     sourceComponent: Performance {}

@@ -136,6 +136,8 @@ CustomMouseArea {
             else if (dragY > Config.launcher.dragThreshold)
                 visibilities.launcher = false;
         }
+        const showLauncher = Config.dashboard.showOnHover && inBottomPanel(panels.launcher, x, y);
+        visibilities.launcher = showLauncher;
 
         // Show dashboard on hover
         const showDashboard = Config.dashboard.showOnHover && inTopPanel(panels.dashboard, x, y);

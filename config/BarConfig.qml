@@ -26,6 +26,7 @@ JsonObject {
         property bool showNetwork: true
         property bool showBluetooth: true
         property bool showBattery: true
+        property bool showAlerts: true
     }
 
     component Sizes: JsonObject {
@@ -34,5 +35,6 @@ JsonObject {
         property int trayMenuWidth: 300
         property int batteryWidth: 250
         property int networkWidth: 320
+        property int alertsWidth: 320
     }
 }

@@ -35,6 +35,11 @@ Item {
             name: "battery",
             item: batteryIcon,
             enabled: Config.bar.status.showBattery
+        },
+        {
+            name: "alerts",
+            item: alertIcon,
+            enabled: true
         }
     ]
 
@@ -188,7 +193,28 @@ Item {
                 fill: 1
             }
         }
+
+        // Battery icon
+        Loader {
+            id: alertIcon
+
+            asynchronous: true
+            // active: Config.bar.status.showBattery
+            active: true
+            visible: active
+
+            sourceComponent: MaterialIcon {
+                animate: true
+                text: Alerts.alerting ? "priority_high" : "check"
+                color: Alerts.alerting ? Colours.palette.m3error : root.colour
+                // text: "priority_high"
+                // color: Colours.palette.m3error
+                fill: 1
+            }
+        }
+
     }
+
 
     Behavior on implicitHeight {
         Anim {}
